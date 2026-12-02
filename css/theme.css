@@ -1,0 +1,24 @@
+/* Theme: light + dark colors and the Light/Dark switch */
+:root {
+  --bg: #f6f9f6; --ink: #16231e; --mut: #5c6b64; --card: #fff; --line: #e1e8e3;
+  --brand: #1e6b4a; --brand2: #15523a; --hot: #e5383b; --sun: #ffc83d; --on: #fff;
+  --tile: 88%; --shadow: rgba(20, 60, 40, 0.14);
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0b1311; --ink: #e8f0eb; --mut: #9db0a6; --card: #14201c; --line: #263630;
+  --brand: #3fae7c; --brand2: #2f9068; --on: #07130e;
+  --tile: 26%; --shadow: rgba(0, 0, 0, 0.55);
+  color-scheme: dark;
+}
+body, header, footer, .card, .box, .cat, .chip, .theme { transition: background 0.3s, border-color 0.3s, color 0.3s; }
+.theme { display: inline-flex; gap: 2px; padding: 3px; background: var(--card); border: 1.5px solid var(--line); border-radius: 99px; }
+.theme button { border: 0; background: transparent; color: var(--mut); cursor: pointer; border-radius: 99px; padding: 5px 11px; font-size: 0.85rem; font-weight: 700; }
+.theme button.on { background: var(--brand); color: var(--on); }
+@media (max-width: 560px) {
+  .theme button span { display: none; }
+  .theme button { padding: 5px 8px; }
+  .nav { gap: 8px; }
+  .side { gap: 5px; }
+  .logo { font-size: 1.1rem; }
+}

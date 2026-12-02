@@ -1,0 +1,87 @@
+/* Navbar */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+  padding-top: env(safe-area-inset-top, 0px);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  height: 64px;
+}
+.logo {
+  font: 800 1.3rem "Bricolage Grotesque";
+  color: var(--brand);
+}
+.links {
+  display: flex;
+  gap: 4px;
+  margin-left: 12px;
+  flex: 1;
+}
+.links a {
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-weight: 500;
+  color: var(--mut);
+}
+.links a:hover,
+.links a.on {
+  color: var(--ink);
+  background: var(--card);
+}
+.side {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.cartb {
+  position: relative;
+}
+.cartb b {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  background: var(--hot);
+  color: #fff;
+  border-radius: 99px;
+  font-size: 0.72rem;
+  min-width: 20px;
+  height: 20px;
+  display: grid;
+  place-items: center;
+}
+.burger {
+  display: none;
+}
+@media (max-width: 860px) {
+  .burger {
+    display: inline-flex;
+  }
+  .links {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: var(--bg);
+    flex-direction: column;
+    padding: 10px 20px 16px;
+    border-bottom: 1px solid var(--line);
+  }
+  .links.open {
+    display: flex;
+  }
+  .hide-m {
+    display: none;
+  }
+}
+.only-m { display: none; }
+@media (max-width: 860px) {
+  .only-m { display: contents; }
+}

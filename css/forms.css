@@ -1,0 +1,43 @@
+/* Forms and search box */
+.search {
+  display: flex;
+  gap: 8px;
+  margin-top: 22px;
+  max-width: 460px;
+}
+.search input,
+.f input,
+.f select,
+.f textarea,
+.ctl input,
+.ctl select {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+}
+.f {
+  display: grid;
+  gap: 12px;
+}
+.f label {
+  display: grid;
+  gap: 4px;
+  font-weight: 500;
+  font-size: 0.92rem;
+}
+.f .g2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.narrow {
+  max-width: 440px;
+  margin: 0 auto;
+}
+.msg {
+  color: var(--hot);
+  font-size: 0.9rem;
+  min-height: 1.2em;
+}

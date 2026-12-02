@@ -1,0 +1,75 @@
+/* Dish cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 18px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition:
+    box-shadow 0.2s,
+    transform 0.2s;
+}
+.card:hover {
+  box-shadow: 0 10px 28px var(--shadow);
+  transform: translateY(-3px);
+}
+.tile {
+  height: 150px;
+  display: grid;
+  place-items: center;
+  font-size: 4.2rem;
+  background: hsl(var(--h) 80% var(--tile));
+  position: relative;
+}
+.tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: var(--hot);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 99px;
+}
+.cb {
+  padding: 14px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+.cb h3 {
+  font-size: 1.1rem;
+  margin: 0;
+}
+.cb p {
+  margin: 0;
+  color: var(--mut);
+  font-size: 0.9rem;
+  flex: 1;
+}
+.pr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 6px;
+}
+.pr b {
+  font-size: 1.15rem;
+}
+.pr s {
+  color: var(--mut);
+  font-size: 0.88rem;
+  margin-left: 6px;
+}
+.st {
+  color: #e6a700;
+  font-size: 0.9rem;
+}
